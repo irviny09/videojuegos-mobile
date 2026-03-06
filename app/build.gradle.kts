@@ -64,8 +64,8 @@ dependencies {
     implementation("com.squareup.retrofit2:retrofit:2.9.0")
     implementation("com.squareup.retrofit2:converter-gson:2.9.0")
 
-    // Glide: Para cargar las imágenes de las URLs en los ImageViews
-    implementation("github.bumptech.glide:glide:4.16.0")
-    annotationProcessor("github.bumptech.glide:compiler:4.16.0")
+    // POR ESTO:
+    implementation("com.github.bumptech.glide:glide:4.16.0")
+    annotationProcessor("com.github.bumptech.glide:compiler:4.16.0")
 
 }
